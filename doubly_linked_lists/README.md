@@ -1,11 +1,10 @@
-README.md for doubly_linked_lists
+# Doubly Linked Lists
 
-0-print_dlistint.c: a function that prints all the elements of a dlistint_t list.
+This project covers doubly linked lists in C.
 
-1-dlistint_len.c: a function that returns the number of elements in a linked dlistint_t list.
-
-2-add_dnodeint.c: a function that adds a new node at the beginning of a dlistint_t list.
-
-3-add_dnodeint_end.c: a function that adds a new node at the end of a dlistint_t list.
-
-
+## Tasks
+- 0: Print all elements of a doubly linked list.
+- 1: Count the number of nodes.
+- 2: Add a node at the beginning.
+- 3: Add a node at the end.
+- 4: frees a list.
