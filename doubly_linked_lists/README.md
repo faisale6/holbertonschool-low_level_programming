@@ -9,3 +9,6 @@ This project covers doubly linked lists in C.
 - 3: Add a node at the end.
 - 4: frees a list.
 - 5: return a node at a specified index in a doubly linked list, or NULL if it does not exist.
+- 6: returns the sum of all the data (n) of a dlistint_t linked list.
+- 7:
+- 8:
