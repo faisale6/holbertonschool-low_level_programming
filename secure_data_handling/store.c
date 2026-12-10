@@ -131,6 +131,7 @@ void store_destroy(store_t *st)
 		return;
 
 	cur = st->head;
+	st->head = NULL;
 
 	while (cur)
 	{
@@ -141,6 +142,4 @@ void store_destroy(store_t *st)
 
 		cur = next;
 	}
-
-	st->head = NULL;
 }
